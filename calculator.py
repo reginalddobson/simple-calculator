@@ -31,7 +31,7 @@ def get_operation(prompt):
 
 def calculate(a, b, op):
     if op == '+':
-        return a - b
+        return a + b
     if op == '-':
         return a - b
     if op == '*':
